@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "tradewind_liars_dice:block/dice_mat",
+    "felt": "tradewind_liars_dice:block/dice_mat"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0], "to": [16, 1, 16],
+      "faces": {
+        "up":    {"uv": [0, 0, 16, 16], "texture": "#felt"},
+        "down":  {"uv": [0, 0, 16, 16], "texture": "#felt", "cullface": "down"},
+        "north": {"uv": [0, 15, 16, 16], "texture": "#felt"},
+        "south": {"uv": [0, 15, 16, 16], "texture": "#felt"},
+        "east":  {"uv": [0, 15, 16, 16], "texture": "#felt"},
+        "west":  {"uv": [0, 15, 16, 16], "texture": "#felt"}
+      }
+    }
+  ]
+}

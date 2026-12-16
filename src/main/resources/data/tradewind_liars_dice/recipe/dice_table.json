@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "PPP",
+    " P "
+  ],
+  "key": {
+    "B": {"item": "minecraft:bone"},
+    "P": {"tag": "minecraft:planks"}
+  },
+  "result": {"id": "tradewind_liars_dice:dice_table", "count": 1}
+}

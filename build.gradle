@@ -1,0 +1,44 @@
+// liars-dice: a Liar's Dice table for human players (NeoForge 1.21.1). No dependencies.
+// Build: ./gw build (JDK 21). The rules live in core/ (pure Java) and are unit-tested without Minecraft.
+
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+version = mod_version
+group = 'io.github.connerkward.liarsdice'
+base { archivesName = 'liarsdice-neoforge-1.21.1' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+    runs {
+        server {
+            server()
+            gameDirectory = project.file('run')
+            programArgument '--nogui'
+        }
+    }
+    mods { liarsdice { sourceSet(sourceSets.main) } }
+}
+
+dependencies {
+    // Tradewind Currency: the one currency seam (OPTIONAL dependency, compileOnly; fallback item in Money; put the Tradewind Currency jar from Modrinth in libs/).
+    compileOnly files("libs/tradewind-currency-neoforge-1.21.1-${currency_version}.jar")
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.2'
+}
+
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    testLogging { events 'passed', 'failed'; exceptionFormat 'full' }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: project.version }
+}

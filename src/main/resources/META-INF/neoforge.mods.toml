@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/connerkward/liars-dice/issues"
+
+[[mods]]
+modId = "tradewind_liars_dice"
+version = "${version}"
+displayName = "Liars Dice Anyone?"
+displayURL = "https://github.com/connerkward/liars-dice/tree/main/liars-dice"
+authors = "connerkward"
+description = '''
+A Dice Table block for playing liar's dice with other players: hidden dice, bids, "Liar!", optional ante (emerald by default).
+'''
+
+[[dependencies.tradewind_liars_dice]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tradewind_liars_dice]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tradewind_liars_dice]]
+    modId="tradewind_currency"
+    type="optional"
+    versionRange="[0.1.0,)"
+    ordering="AFTER"
+    side="BOTH"

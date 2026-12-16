@@ -1,0 +1,46 @@
+{
+  "mod_id": "tradewind_liars_dice",
+  "display_name": "Liars Dice Anyone?",
+  "slug": "liars-dice-anyone",
+  "summary": "A Dice Table for playing liar's dice with your friends: hidden dice, bids, calling Liar!, and an optional ante.",
+  "license_id": "MIT",
+  "version_from": "gradle.properties",
+  "jar": "build/libs/liarsdice-neoforge-1.21.1-{version}.jar",
+  "client_side": "required",
+  "server_side": "required",
+  "modrinth_categories": [
+    "minigame",
+    "decoration"
+  ],
+  "curseforge_categories": [],
+  "dependencies": [
+    {
+      "name": "Tradewind Currency",
+      "modrinth": "tradewind-currency",
+      "curseforge": "tradewind-currency",
+      "type": "optional"
+    }
+  ],
+  "links": {
+    "source": "https://github.com/connerkward/liars-dice",
+    "issues": "https://github.com/connerkward/liars-dice/issues"
+  },
+  "listing": {
+    "modrinth": "publish/MODRINTH.md",
+    "curseforge": "publish/CURSEFORGE.md",
+    "changelog": "publish/CHANGELOG.md",
+    "icon": "publish/icon.png",
+    "banner": "publish/banner.png"
+  },
+  "gallery": [],
+  "export": {
+    "exclude": [
+      "build/**",
+      "run/**",
+      ".gradle/**",
+      "libs/**",
+      "publish/RELEASE.md"
+    ],
+    "jar_exclude": []
+  }
+}
