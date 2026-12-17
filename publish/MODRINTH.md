@@ -12,25 +12,24 @@ Field values for the project and version forms (the upload script reads `publish
 - Icon: later
 
 ## Dependencies
-- Tradewind Currency (optional)
 
 ## Description (markdown body)
 
 Bluff your friends over a round of dice.
 
-**Liars Dice Anyone?** adds a Dice Table you can sit around with two to six players. Everyone gets five hidden dice, bids go round the table, and anyone can call **Liar!** to reveal them all. No bots and no other mods needed: the whole game runs in a simple screen.
+**Liars Dice Anyone?** puts a Dice Table in your world, the kind you would find in the back of a harbour tavern. Pull up a chair with up to five friends. Everyone gets five hidden dice, bids go round the table, and anyone can call **Liar!** and make everybody show what they had.
 
-## Features
-- **Dice Table and Dice Mat.** Craft a table to sit at, or lay a one-pixel Dice Mat on any floor or ship deck.
-- **The real game.** Raise the count or the face, or call Liar. A wrong call or a bad bid costs a die; the last player with dice wins the pot.
-- **Optional ante.** The host can set a stake paid in emeralds by default; the winner takes the pot.
-- **Keyboard friendly.** Enter to bid, L for Liar, arrows or 1-6 to change your bid.
-- **Fair play.** Walk away, disconnect or take too long and the game calls it for you; breaking the table mid-game refunds every ante.
+<!-- gallery -->
+
+## How it plays
+- **A table or a mat.** Craft a Dice Table to sit at, or lay a one-pixel Dice Mat on any floor, or on a ship's deck.
+- **The real game.** Raise the count or the face, or call Liar. A wrong call or a bad bid costs a die. The last player holding dice wins.
+- **An optional ante.** The host can set a stake, paid in emeralds by default, and the winner takes the pot.
+- **Quick controls.** Enter to bid, L for Liar, arrow keys or 1 to 6 to change your bid.
+- **Fair play.** If someone leaves or stalls, the game calls it for them. Break the table mid-game and every ante is refunded.
+
+## Getting started
+Craft a Dice Table or Dice Mat, place it, and sit down with two to six players. Which item is used for the ante is set in the config.
 
 ## Requirements
-- Minecraft 1.21.1, NeoForge
-- Install on both client and server.
-
-## Good to know
-- With Tradewind Currency installed the ante is paid in its currency; without it the ante item is set in the config (emerald by default).
-- A mat on a moving ship deck stays in reach of players riding it.
+Minecraft 1.21.1 and NeoForge. Nothing else. Install on both the client and the server.
