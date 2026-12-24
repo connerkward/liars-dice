@@ -1,0 +1,96 @@
+{
+  "mod": "liars-dice",
+  "features": [
+    {
+      "id": "dice-table",
+      "name": "Craft and place a Dice Table and sit down (2 to 6 players)",
+      "stage": "agent-tested",
+      "evidence": "docs/experiments/2026-12-05-liars-dice.md: headless server run, setblock, recipe present, FakePlayers seated at it; block model never seen on a client",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "dice-mat",
+      "name": "Lay a flat Dice Mat on a floor or ship deck to play",
+      "stage": "built",
+      "evidence": "MM-185 handoff (docs/handoffs/2026-12-14-autonomous-session.md) says untested",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "bids-and-liar",
+      "name": "Hidden dice, raising bids and calling Liar!: wrong call or bad bid costs a die, last player standing wins",
+      "stage": "agent-tested",
+      "evidence": "unit test LiarsDiceGameTest (raise rules, call outcomes, elimination, 300 random games); headless server simulate run in docs/experiments/2026-12-05-liars-dice.md",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "private-dice",
+      "name": "You only see your own dice until the reveal",
+      "stage": "agent-tested",
+      "evidence": "unit test LiarsDiceGameTest.privacyOnlyOwnDiceUntilReveal; per-viewer payload not seen on a client",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "ante-pot",
+      "name": "Host sets an ante (emeralds by default); the winner takes the pot",
+      "stage": "agent-tested",
+      "evidence": "docs/experiments/2026-12-05-liars-dice.md: headless run ante 3, winner got the pot of 6 emeralds; MoneyMathTest",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "table-break-refund",
+      "name": "Break the table mid-game and every ante is refunded",
+      "stage": "agent-tested",
+      "evidence": "docs/experiments/2026-12-05-liars-dice.md: headless run, setblock air during reveal, antes refunded",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "stall-and-leave-rules",
+      "name": "A stalling or departing player is handled: 45 s timer calls for them, walking away forfeits",
+      "stage": "agent-tested",
+      "evidence": "unit test timerCallsWhenABidStands, forfeit tests; headless walk-away run forfeited after ~9.5 s (docs/experiments/2026-12-05-liars-dice.md)",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "game-screen-and-keys",
+      "name": "Game screen with dice, bid stepper and Liar! button; Enter, L, arrows and 1-6 keys",
+      "stage": "built",
+      "evidence": "docs/experiments/2026-12-05-liars-dice.md lists the screen as needing a client check",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "play-on-ship-deck",
+      "name": "Play at a table or mat on a moving ship",
+      "stage": "built",
+      "evidence": "docs/experiments/2026-12-05-liars-dice.md: not drivable headless; only a code-reading claim; a game does not survive assembling the ship around it",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "chat-and-actionbar",
+      "name": "Bids and results show in the action bar and chat for bystanders",
+      "stage": "built",
+      "evidence": "",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    }
+  ],
+  "override": null
+}

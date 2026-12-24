@@ -13,7 +13,9 @@
     "minigame",
     "decoration"
   ],
-  "curseforge_categories": [],
+  "curseforge_categories": [
+    "Adventure and RPG"
+  ],
   "dependencies": [],
   "links": {
     "source": "https://github.com/connerkward/liars-dice",
@@ -55,6 +57,9 @@
   },
   "curseforge": {
     "project_id": 1878883,
-    "url": "https://www.curseforge.com/minecraft/mc-mods/liars-dice-anyone"
+    "url": "https://www.curseforge.com/minecraft/mc-mods/liars-dice-anyone",
+    "files": {
+      "0.1.3": 10562934
+    }
   }
 }
